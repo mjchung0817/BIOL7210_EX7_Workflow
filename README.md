@@ -88,6 +88,10 @@ Under `results_test/` (for `-profile test`):
 ![Workflow Diagram](nf_workflow.jpg)
 
 ## Optional DAG / timeline
+
+`-with-dag dag.png` auto-generates a directed acyclic graph image showing all processes and how they connect via channels. 
+By extensions, `-with-timeline timeline.html` produces an HTML file showing each task's start time and duration. 
+
 ```bash
 nextflow run main.nf -profile test,conda -with-dag dag.png -with-timeline timeline.html
 ```
