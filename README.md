@@ -85,7 +85,7 @@ Under `results_test/` (for `-profile test`):
 
 ## Workflow Diagram
 
-![Workflow Diagram](IMG_94E81B378779-1.jpeg)
+![Workflow Diagram](nf_workflow.jpg)
 
 ## Optional DAG / timeline
 ```bash
