@@ -1,0 +1,11 @@
+.nextflow/
+.nextflow.log*
+work/
+results/
+results_test/
+timeline.html
+report.html
+trace.txt
+dag.dot
+.DS_Store
+nextflow_assignment.md
